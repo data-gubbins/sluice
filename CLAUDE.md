@@ -97,7 +97,7 @@ not listed here follows the programme stack.
   `verbatimModuleSyntax`, `isolatedModules`, `useUnknownInCatchVariables`,
   `noImplicitOverride`, etc. are all enabled in `tsconfig.json`.
 - **`[SCOPE-02]` deviation — `target`/`lib` are `ES2025`, not the baseline `ES2024`.**
-  Intentional: `engines.node` is `>=24.16.0` (`.nvmrc` 24.17.0), which fully supports
+  Intentional: the `engines.node` floor is Node 24 (`>=24.18.0`), which fully supports
   ES2025, so Sluice runs one notch ahead of the `[C-01]` baseline tsconfig.
 - **Tests are not yet typechecked _in this package_.** `pnpm typecheck` here covers
   `src/` only; run `pnpm typecheck:tests` by hand. **The other four packages now gate
