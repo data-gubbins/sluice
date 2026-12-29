@@ -26,6 +26,7 @@
   },
   "devDependencies": {
     "@caracal-lynx/eslint-config": "workspace:^",
+    "@typescript/native": "catalog:",
     "eslint": "catalog:",
     "js-yaml": "^4.3.2",
     "tsx": "catalog:",

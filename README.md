@@ -106,7 +106,7 @@ flowchart LR
 
 | What           | Package                       | Why                                                                               |
 | -------------- | ----------------------------- | --------------------------------------------------------------------------------- |
-| 🔤 Language    | TypeScript 6.x `strict`       | Because `any` is a cry for help                                                   |
+| 🔤 Language    | TypeScript 7.x `strict`       | Because `any` is a cry for help                                                   |
 | 🟢 Runtime     | Node.js 24.18 or newer        | Tested on Node 24 and Node 26, both LTS lines                                     |
 | 📋 Config      | `js-yaml` + `zod`             | YAML in, typed objects out                                                        |
 | 🗄️ SQL Server  | `mssql`                       | Because the legacy DB is always SQL Server                                        |
