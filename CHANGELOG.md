@@ -1,5 +1,13 @@
 # @caracal-lynx/sluice
 
+## 0.16.1
+
+### Patch Changes
+
+- [#345](https://github.com/caracal-lynx/data-gubbins/pull/345) [`d05a230`](https://github.com/caracal-lynx/data-gubbins/commit/d05a2301135415aed54bdb8ff488cd19d888d550) Thanks [@michaelscott-1963](https://github.com/michaelscott-1963)! - Raise the minimum supported Node.js version from 24.16.0 to 24.18.0, matching the other Data Gubbins packages. CI now tests that exact version. Node 24 and Node 26 are both supported (DAG-280).
+
+- [#348](https://github.com/caracal-lynx/data-gubbins/pull/348) [`7b95d8f`](https://github.com/caracal-lynx/data-gubbins/commit/7b95d8f1232d9caa61128010e4f6cc4f03783331) Thanks [@michaelscott-1963](https://github.com/michaelscott-1963)! - Build with TypeScript 7.1. The published type declarations are equivalent; only their formatting changed (DAG-71).
+
 ## 0.16.0
 
 ### Minor Changes
