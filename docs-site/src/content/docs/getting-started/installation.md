@@ -7,7 +7,7 @@ Sluice is a Node.js CLI tool published to npm as [`@caracal-lynx/sluice`](https:
 
 ## Prerequisites
 
-- **Node.js 24 LTS or newer.** Sluice depends on `@duckdb/node-api`, which targets the current Node ABI. Download from [nodejs.org](https://nodejs.org/).
+- **Node.js 24.18 or newer.** Sluice is tested on Node 24 and Node 26, both LTS lines. Download from [nodejs.org](https://nodejs.org/).
 - **A terminal.** Sluice is a CLI; there is no UI. On Windows the team uses PowerShell 7 on Windows Terminal — anything POSIX or PowerShell-compatible works.
 
 Confirm your Node version:

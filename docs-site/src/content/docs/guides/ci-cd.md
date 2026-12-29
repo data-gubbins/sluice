@@ -43,7 +43,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: "24"
+          node-version: "26"
           cache: npm
       - run: npm ci
       - name: Validate every pipeline against fixtures
@@ -67,7 +67,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: "24", cache: npm }
+        with: { node-version: "26", cache: npm }
       - run: npm ci
       - name: Run pipelines against real source/target
         env:

@@ -9,7 +9,7 @@
 > Issues and discussions are very welcome.
 
 [![npm](https://img.shields.io/npm/v/@caracal-lynx/sluice)](https://www.npmjs.com/package/@caracal-lynx/sluice)
-[![Node 24](https://img.shields.io/badge/Node-24_LTS-green)](https://nodejs.org)
+[![Node 24.18 or newer](https://img.shields.io/badge/Node-%3E%3D24.18-green)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.x-blue)](https://www.typescriptlang.org)
 [![License](https://img.shields.io/badge/license-Elastic_2.0-blue)](docs/licensing-faq.md)
 [![Docs](https://img.shields.io/badge/docs-caracal--lynx.github.io-00b8d4)](https://caracal-lynx.github.io/sluice/)
@@ -107,7 +107,7 @@ flowchart LR
 | What           | Package                       | Why                                                                               |
 | -------------- | ----------------------------- | --------------------------------------------------------------------------------- |
 | 🔤 Language    | TypeScript 6.x `strict`       | Because `any` is a cry for help                                                   |
-| 🟢 Runtime     | Node.js 24 LTS                | Active LTS until April 2028; OpenSSL 3.5; ESM-stable                              |
+| 🟢 Runtime     | Node.js 24.18 or newer        | Tested on Node 24 and Node 26, both LTS lines                                     |
 | 📋 Config      | `js-yaml` + `zod`             | YAML in, typed objects out                                                        |
 | 🗄️ SQL Server  | `mssql`                       | Because the legacy DB is always SQL Server                                        |
 | 📊 Staging     | `@duckdb/node-api` (embedded) | Promise-native, ABI-stable — no server, no `npm rebuild` after Node version bumps |
