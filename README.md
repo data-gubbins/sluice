@@ -12,9 +12,9 @@
 [![Node 24.18 or newer](https://img.shields.io/badge/Node-%3E%3D24.18-green)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.x-blue)](https://www.typescriptlang.org)
 [![License](https://img.shields.io/badge/license-Elastic_2.0-blue)](docs/licensing-faq.md)
-[![Docs](https://img.shields.io/badge/docs-caracal--lynx.github.io-00b8d4)](https://caracal-lynx.github.io/sluice/)
+[![Docs](https://img.shields.io/badge/docs-data--gubbins.github.io-00b8d4)](https://data-gubbins.github.io/sluice/)
 
-📖 **Full documentation:** <https://caracal-lynx.github.io/sluice/>
+📖 **Full documentation:** <https://data-gubbins.github.io/sluice/>
 
 ---
 
@@ -666,8 +666,8 @@ The Sluice core CLI is open-source and free to use. Caracal Lynx offers addition
 
 ## 🤝 Community
 
-- 🐛 [Report a bug or request a feature](https://github.com/caracal-lynx/sluice/issues/new/choose)
-- 💬 [Ask a question or share a use case](https://github.com/caracal-lynx/sluice/discussions)
+- 🐛 [Report a bug or request a feature](https://github.com/data-gubbins/sluice/issues/new/choose)
+- 💬 [Ask a question or share a use case](https://github.com/data-gubbins/sluice/discussions)
 - 🤲 [Contributing guide](CONTRIBUTING.md)
 - 🤝 [Code of Conduct](CODE_OF_CONDUCT.md)
 

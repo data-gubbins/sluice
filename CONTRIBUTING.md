@@ -27,7 +27,7 @@ work happens upstream in the private monorepo.
   version, and the OS.
 - [Feature request](.github/ISSUE_TEMPLATE/feature_request.yml) — describe the
   use case and the proposed YAML or API shape.
-- [Discussions](https://github.com/caracal-lynx/sluice/discussions) for general
+- [Discussions](https://github.com/data-gubbins/sluice/discussions) for general
   questions and "how do I…?".
 
 **Security reports** go to **security@caracallynx.com**, never to a public

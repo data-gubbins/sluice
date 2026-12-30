@@ -56,7 +56,7 @@ The `@caracal-lynx/sluice` npm package includes:
 - The plugin system (Tier 1 YAML composite rules, Tier 2 file plugins, Tier 3 npm packages).
 - The DuckDB-backed staging layer.
 
-All of the above works in a plain install, with no feature gates and no licence checks, under the [Elastic Licence 2.0](https://github.com/caracal-lynx/sluice/blob/master/LICENSE).
+All of the above works in a plain install, with no feature gates and no licence checks, under the [Elastic Licence 2.0](https://github.com/data-gubbins/sluice/blob/master/LICENSE).
 
 Delivered separately as private packages: the **Enrich** service (`@caracal-lynx/sluice-enrich`, which adds the async third-party lookup phase), the country and domain **rule packages**, and the **MCP server** — see [Commercial Support](/sluice/commercial-support/).
 

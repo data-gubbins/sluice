@@ -5,7 +5,7 @@ import mermaid from "astro-mermaid";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://caracal-lynx.github.io",
+  site: "https://data-gubbins.github.io",
   base: "/sluice/",
   integrations: [
     // MUST stay before starlight(). Both process markdown, and mermaid has to claim
@@ -62,11 +62,11 @@ export default defineConfig({
         {
           icon: "github",
           label: "GitHub",
-          href: "https://github.com/caracal-lynx/sluice",
+          href: "https://github.com/data-gubbins/sluice",
         },
       ],
       editLink: {
-        baseUrl: "https://github.com/caracal-lynx/sluice/edit/master/docs-site/",
+        baseUrl: "https://github.com/data-gubbins/sluice/edit/master/docs-site/",
       },
       lastUpdated: true,
       pagination: true,

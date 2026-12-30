@@ -143,10 +143,10 @@ import { Aside } from '@astrojs/starlight/components';
   (or \`pnpm --filter docs-site predev\`) to regenerate.
 */}
 
-This page is the definitive, searchable reference for every key in a Sluice pipeline YAML. It is **auto-generated from the Zod schema** in [\`src/config/schema.ts\`](https://github.com/caracal-lynx/sluice/blob/master/src/config/schema.ts) so it cannot drift from the code.
+This page is the definitive, searchable reference for every key in a Sluice pipeline YAML. It is **auto-generated from the Zod schema** in [\`src/config/schema.ts\`](https://github.com/data-gubbins/sluice/blob/master/src/config/schema.ts) so it cannot drift from the code.
 
 <Aside type="note" title="Generated content">
-Field descriptions come from \`.describe()\` calls in the Zod schema. If a row's description is blank, contribute a description by adding a \`.describe('…')\` to the corresponding field in [\`src/config/schema.ts\`](https://github.com/caracal-lynx/sluice/blob/master/src/config/schema.ts).
+Field descriptions come from \`.describe()\` calls in the Zod schema. If a row's description is blank, contribute a description by adding a \`.describe('…')\` to the corresponding field in [\`src/config/schema.ts\`](https://github.com/data-gubbins/sluice/blob/master/src/config/schema.ts).
 </Aside>
 
 ## Top-level structure

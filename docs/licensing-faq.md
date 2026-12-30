@@ -18,7 +18,7 @@ Sluice is published under the **Elastic Licence 2.0 (ELv2)**. This page explains
 
 ## Can I modify Sluice for my own use?
 
-**Yes.** You can fork the repository, modify the code, and run your modified version internally. You are not required to publish your changes. Note that this repository is a read-only release mirror, so a fork cannot be merged back — if you want a change in Sluice itself, [open an issue](https://github.com/caracal-lynx/sluice/issues).
+**Yes.** You can fork the repository, modify the code, and run your modified version internally. You are not required to publish your changes. Note that this repository is a read-only release mirror, so a fork cannot be merged back — if you want a change in Sluice itself, [open an issue](https://github.com/data-gubbins/sluice/issues).
 
 ---
 

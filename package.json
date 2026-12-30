@@ -4,13 +4,13 @@
   "description": "Config-driven ETL toolkit for ERP data migrations",
   "license": "Elastic-2.0",
   "author": "Caracal Lynx Limited <sluice@caracallynx.com> (https://caracallynx.com)",
-  "homepage": "https://github.com/caracal-lynx/sluice#readme",
+  "homepage": "https://github.com/data-gubbins/sluice#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/caracal-lynx/sluice.git"
+    "url": "git+https://github.com/data-gubbins/sluice.git"
   },
   "bugs": {
-    "url": "https://github.com/caracal-lynx/sluice/issues"
+    "url": "https://github.com/data-gubbins/sluice/issues"
   },
   "keywords": [
     "etl",

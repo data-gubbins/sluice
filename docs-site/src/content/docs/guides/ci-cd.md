@@ -109,7 +109,7 @@ source:
   run: npx sluice run pipeline.yaml
 ```
 
-Sluice's [`ConfigLoader`](https://github.com/caracal-lynx/sluice/blob/master/src/config/loader.ts) interpolates the tokens **before** Zod validation runs, so the schema only ever sees plain strings — and the YAML never contains a secret.
+Sluice's [`ConfigLoader`](https://github.com/data-gubbins/sluice/blob/master/src/config/loader.ts) interpolates the tokens **before** Zod validation runs, so the schema only ever sees plain strings — and the YAML never contains a secret.
 
 ## Uploading run artefacts
 

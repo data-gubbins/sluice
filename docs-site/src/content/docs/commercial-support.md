@@ -3,7 +3,7 @@ title: Commercial Support
 description: Sluice is built and maintained by Caracal Lynx Limited. Paid services include AI Data Readiness Audits, the Enrich service, domain rule packages, the MCP server, and full migration delivery.
 ---
 
-Sluice is open source and free under the [Elastic Licence 2.0](https://github.com/caracal-lynx/sluice/blob/master/LICENSE). It is built and maintained by **Caracal Lynx Limited** (Scottish company SC826823) — an IT and data consultancy specialising in data migrations and data quality for organisations adopting AI tools.
+Sluice is open source and free under the [Elastic Licence 2.0](https://github.com/data-gubbins/sluice/blob/master/LICENSE). It is built and maintained by **Caracal Lynx Limited** (Scottish company SC826823) — an IT and data consultancy specialising in data migrations and data quality for organisations adopting AI tools.
 
 Everything the CLI does is in the open-source core. That includes:
 

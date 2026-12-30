@@ -63,7 +63,7 @@ export interface MergeStrategyPlugin {
 }
 ```
 
-Strategies receive an open `StagingStore` and a priority-ordered list of source tables. The strategy is responsible for materialising `stg_merged` (and optionally `stg_merge_conflicts`) and returning a `MergeResult`. The four built-in strategies (`coalesce`, `priority-override`, `union`, `intersect`) are the canonical reference implementations — see [`src/merge/strategies/`](https://github.com/caracal-lynx/sluice/tree/master/src/merge/strategies).
+Strategies receive an open `StagingStore` and a priority-ordered list of source tables. The strategy is responsible for materialising `stg_merged` (and optionally `stg_merge_conflicts`) and returning a `MergeResult`. The four built-in strategies (`coalesce`, `priority-override`, `union`, `intersect`) are the canonical reference implementations — see [`src/merge/strategies/`](https://github.com/data-gubbins/sluice/tree/master/src/merge/strategies).
 
 ### `SourceAdapter` and `TargetAdapter`
 
@@ -155,5 +155,5 @@ It reports **ids only** — not descriptions, and not which tier each plugin cam
 ## See also
 
 - [Plugin System](/sluice/guides/plugin-system/) — how to write plugins
-- [PLUGINS.md](https://github.com/caracal-lynx/sluice/blob/master/PLUGINS.md) — full author guide
+- [PLUGINS.md](https://github.com/data-gubbins/sluice/blob/master/PLUGINS.md) — full author guide
 - [How It Works](/sluice/architecture/how-it-works/) — runtime architecture
